@@ -1,0 +1,14 @@
+.hero {
+  background: linear-gradient(to right, #1d2671, #c33764);
+  color: white;
+  padding: 100px 0;
+}
+.apply-banner {
+  position: sticky;
+  top: 0;
+  background: #ffc107;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  z-index: 1000;
+}
